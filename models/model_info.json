@@ -1,0 +1,23 @@
+{
+  "accuracy": 0.7863,
+  "cv_mean": 0.7687,
+  "cv_std": 0.0168,
+  "labels": [
+    "stable",
+    "watch",
+    "distress"
+  ],
+  "n_train": 19618,
+  "n_test": 4905,
+  "dataset": "Kaggle: suchintikasarkar/sentiment-analysis-for-mental-health",
+  "kaggle_used": true,
+  "label_mapping": {
+    "Normal": "stable",
+    "Anxiety": "stable",
+    "Depression": "watch",
+    "Stress": "watch",
+    "Bipolar": "watch",
+    "Personality disorder": "distress",
+    "Suicidal": "distress"
+  }
+}
